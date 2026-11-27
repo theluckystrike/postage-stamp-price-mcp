@@ -3,7 +3,7 @@
   "name": "io.github.theluckystrike/postage-stamp-price-mcp",
   "title": "Postage Stamp Price MCP",
   "description": "How much is a stamp: USPS Forever stamp, postcard, international and letter postage by weight.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/theluckystrike/postage-stamp-price-mcp",
     "source": "github"
@@ -13,5 +13,6 @@
       "type": "streamable-http",
       "url": "https://postage-stamp-price-mcp.lipmichal.workers.dev/mcp"
     }
-  ]
+  ],
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/postage-stamp-price-mcp/"
 }
